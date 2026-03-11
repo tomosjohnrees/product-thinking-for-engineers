@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "If every item is labeled critical, the label has stopped carrying information."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What does prioritization fundamentally require?",
+    "options": [
+      "Avoiding tradeoffs so stakeholders stay aligned",
+      "Choosing how to spend limited time and attention across competing bets",
+      "Ranking work only by story points",
+      "Giving every high-value request partial scope"
+    ],
+    "answer": 1,
+    "explanation": "Prioritization is about scarcity. If the team commits to one thing, something else necessarily waits."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Prioritization",
+    "body": "Imagine packing a small suitcase for a week-long trip.\n\nPriority is not deciding which items are nice. It is deciding what earns space when the suitcase is too small for everything."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "priority-score.ts",
+    "label": "priority-score.ts"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Translate engineering work into outcome language when it materially changes launch reliability, speed to learning, or user trust."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why is sequencing different from simple ranking?",
+    "options": [
+      "Because sequencing considers which steps reduce risk or create useful learning for later bets",
+      "Because sequencing ignores effort",
+      "Because sequencing only matters for infrastructure teams",
+      "Because sequencing means building the largest project first"
+    ],
+    "answer": 0,
+    "explanation": "Sequencing asks what order creates the most leverage, learning, or risk reduction rather than just which item sounds biggest."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: why urgency gets abused",
+    "body": "Urgency language often hides status pressure or stakeholder anxiety.\n\nA useful response is to ask what concrete cost appears if the work slips by a week, a month, or a quarter. If nobody can answer, the urgency may be performative."
+  },
+  {
+    "type": "quiz",
+    "question": "A PM wants a full self-serve migration flow, but engineers know duplicate-account bugs will make the launch unreliable. What is the strongest product-thinking response?",
+    "options": [
+      "Ship the self-serve flow now and fix duplicates later if customers complain",
+      "Frame the cleanup work as part of the product bet because it is necessary to make the user outcome reliable",
+      "Refuse the project because technical debt always wins",
+      "Estimate both efforts separately and stay out of the prioritization discussion"
+    ],
+    "answer": 1,
+    "explanation": "When foundational reliability blocks the intended user outcome, the enabling engineering work is part of the product decision, not a separate concern."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can explain how to prioritize and sequence product work with engineering tradeoffs visible"
+  }
+]

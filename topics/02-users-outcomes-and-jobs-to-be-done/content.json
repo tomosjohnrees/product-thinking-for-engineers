@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "A request phrased as **add X** is often evidence. It is rarely the final framing of the problem."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the main advantage of describing a job instead of starting with the requested feature?",
+    "options": [
+      "It guarantees the same solution will work for every user",
+      "It helps the team understand the progress the user wants, not just the first solution they named",
+      "It removes the need for prioritization",
+      "It turns subjective user needs into pure technical requirements"
+    ],
+    "answer": 1,
+    "explanation": "The job frames the underlying progress and context. That keeps the team open to solutions that may work better than the initial request."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: What a job really is",
+    "body": "A feature request is like someone saying they need a drill.\n\nUsually they do not want the drill.\nThey want the hole.\nAnd sometimes they do not even want the hole.\nThey want the shelf on the wall so the room works better."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "job-story.ts",
+    "label": "job-story.ts"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "If you are stuck, ask: **what are they trying to get done five minutes before and five minutes after this feature shows up?**"
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why might two users ask for the same feature but still require different solutions?",
+    "options": [
+      "Because users rarely understand their own work",
+      "Because identical requests always mean identical outcomes",
+      "Because the visible request can hide different motivations, risks, and success criteria",
+      "Because feature requests should never be taken seriously"
+    ],
+    "answer": 2,
+    "explanation": "The same request can serve different jobs. Understanding the motivation and desired outcome prevents shallow alignment."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: jobs, segments, and context",
+    "body": "Jobs-to-be-done is not a substitute for segmentation. It gives segmentation sharper edges.\n\nIf two groups share the same job but face different constraints, the implementation may still diverge. That is why good teams pair job language with role, environment, frequency, and risk."
+  },
+  {
+    "type": "quiz",
+    "question": "A customer success team asks for AI summaries in the account view. Calls reveal the real pain is scanning a long activity feed before renewal meetings. What is the best next step?",
+    "options": [
+      "Commit to AI summaries immediately because customers requested them",
+      "Reframe the work around faster pre-meeting preparation and compare multiple solution options",
+      "Reject the request because AI is trendy",
+      "Wait until every customer asks for the same thing"
+    ],
+    "answer": 1,
+    "explanation": "The request is a clue, not a verdict. Reframing around the real job lets the team explore options like better filtering, pinned highlights, or summaries."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can turn a feature request into a clearer statement of the user job behind it"
+  }
+]

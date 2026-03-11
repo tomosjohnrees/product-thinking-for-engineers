@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Map the system boundaries alongside the user steps. Cross-system handoffs often explain why a journey feels brittle."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why is journey mapping useful before improving a specific screen?",
+    "options": [
+      "Because every screen is equally important and needs the same attention",
+      "Because it shows where the real bottleneck sits in the full user path",
+      "Because it replaces the need for metrics",
+      "Because it ensures users will prefer the new design"
+    ],
+    "answer": 1,
+    "explanation": "Journey mapping reveals where the flow actually breaks down so the team does not optimize a minor step while missing the main blocker."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: A journey map",
+    "body": "A journey map is like tracing a package from warehouse shelf to customer doorstep.\n\nIf the package keeps arriving late, repainting the delivery van will not help much if the real delay is at the packing station."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "journey-funnel.ts",
+    "label": "journey-funnel.ts"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "A low-frequency issue can still matter if the consequence is severe enough, like failed payroll or regulatory exposure."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Which combination best helps determine whether friction deserves urgent attention?",
+    "options": [
+      "Color palette, code complexity, and design preference",
+      "Frequency, severity, and consequence",
+      "Velocity, roadmap status, and ticket size",
+      "QA effort, browser support, and meeting time"
+    ],
+    "answer": 1,
+    "explanation": "Frequency tells you how common the issue is, severity tells you how hard it is to recover, and consequence shows what is at stake if users fail."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: invisible handoffs create hidden friction",
+    "body": "Many of the most expensive breakdowns happen where ownership is split: between setup and billing, between app and email, between product UI and admin tooling.\n\nEngineers often have the clearest view of those seams, which is why they are well placed to surface journey risk."
+  },
+  {
+    "type": "quiz",
+    "question": "Your team improved the final confirmation page in onboarding, but the biggest completion drop still happens at domain verification. What does that indicate?",
+    "options": [
+      "The team improved the wrong step in the journey",
+      "Confirmation pages are always a bad investment",
+      "Completion data is not useful for product work",
+      "The only fix is to add more tutorial content"
+    ],
+    "answer": 0,
+    "explanation": "The local improvement may be fine, but it did not target the stage with the biggest friction. Journey context shows where effort should go next."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can map a user journey and spot the friction that matters most"
+  }
+]

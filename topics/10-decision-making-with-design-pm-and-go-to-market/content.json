@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Separate facts, assumptions, and recommendations in writing. It makes disagreement much more productive."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is a strong sign that a cross-functional conversation needs better framing?",
+    "options": [
+      "Everyone agrees quickly with the PM",
+      "Different functions are debating different implicit questions at the same time",
+      "The meeting includes design and engineering together",
+      "There are more than three options on the table"
+    ],
+    "answer": 1,
+    "explanation": "When each function is answering a different question, the conversation stalls. A shared decision frame brings the tradeoff back into focus."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Decision framing",
+    "body": "Decision framing is like making sure everyone at a table is looking at the same map before arguing about the route.\n\nIf one person thinks you are choosing the fastest road and another thinks you are choosing the safest road, the debate will sound chaotic even if everyone is smart."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "decision-brief.ts",
+    "label": "decision-brief.ts"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "Influence is often about making consequences legible, not about owning the final call."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "How should engineers present technical concerns in product discussions?",
+    "options": [
+      "As pure architecture preferences so the team trusts engineering judgment",
+      "In terms of the user, business, rollout, or future-option consequences they create",
+      "Only after the roadmap is locked",
+      "By avoiding recommendations and listing only implementation details"
+    ],
+    "answer": 1,
+    "explanation": "Technical concerns become actionable in product decisions when their consequences are legible to the broader team."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: clarity beats optimism near launch",
+    "body": "Late-stage collaboration often rewards vague confidence because it feels smoother in the moment.\n\nBut teams pay for that later in fire drills, hidden scope cuts, and trust loss. Clear tradeoffs are kinder than cheerful ambiguity."
+  },
+  {
+    "type": "quiz",
+    "question": "Go-to-market wants a launch date, but a permissions edge case could expose the wrong data for admin assistants. What is the strongest response?",
+    "options": [
+      "Promise the date and hope QA catches it",
+      "State the risk clearly and propose a constrained v1 scope that preserves the date without hiding the tradeoff",
+      "Block the launch until every future role combination is supported",
+      "Stay quiet because launch timing is not an engineering concern"
+    ],
+    "answer": 1,
+    "explanation": "Product thinking makes the tradeoff visible and proposes a path that balances user value, timing, and risk honestly."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can contribute to cross-functional product decisions with clearer tradeoffs and constraints"
+  }
+]

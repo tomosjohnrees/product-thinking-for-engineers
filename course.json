@@ -1,0 +1,29 @@
+{
+  "id": "product-thinking-for-engineers",
+  "title": "Product Thinking for Engineers",
+  "description": "A practical course for engineers who want to connect technical decisions to user outcomes, prioritization, experimentation, cross-functional tradeoffs, and post-launch learning.",
+  "version": "1.0.0",
+  "author": "Tomos Rees",
+  "tags": [
+    "product-thinking",
+    "software-engineering",
+    "product-strategy",
+    "user-research",
+    "metrics",
+    "career-growth"
+  ],
+  "topicOrder": [
+    "01-why-product-thinking-matters-for-engineers",
+    "02-users-outcomes-and-jobs-to-be-done",
+    "03-problem-framing-and-opportunity-sizing",
+    "04-metrics-guardrails-and-what-good-looks-like",
+    "05-user-journeys-and-friction-mapping",
+    "06-prioritization-tradeoffs-and-sequencing",
+    "07-discovery-for-engineers-interviews-support-and-logs",
+    "08-shaping-solutions-and-defining-constraints",
+    "09-experiments-prototypes-and-risk-reduction",
+    "10-decision-making-with-design-pm-and-go-to-market",
+    "11-shipping-learning-and-feedback-loops",
+    "12-operating-like-a-product-engineer"
+  ]
+}

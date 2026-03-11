@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "If the team cannot state what happens when the problem occurs, you probably do not have a usable problem frame yet."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What makes a problem statement more useful for a product team?",
+    "options": [
+      "It uses broad language so many people can agree with it",
+      "It names the affected user, failure, evidence, and consequence clearly enough to investigate",
+      "It focuses only on the requested feature so engineering can estimate faster",
+      "It avoids mentioning assumptions because those can change"
+    ],
+    "answer": 1,
+    "explanation": "A useful problem statement gives the team enough specificity to assess frequency, impact, and solution options."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Opportunity sizing",
+    "body": "Think of opportunity sizing like deciding which leak in a boat to fix first.\n\nYou care about how big the leak is, how many seats it puts at risk, and whether you are actually looking at a leak instead of spilled water."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "opportunity-sizing.ts",
+    "label": "opportunity-sizing.ts"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Use rough numbers early, but write down where they came from. A shaky estimate with visible assumptions is better than fake certainty."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why is confidence an important part of opportunity sizing?",
+    "options": [
+      "Because a loud anecdote and a repeated pattern should be weighted differently",
+      "Because it lets the team ignore implementation cost",
+      "Because it guarantees the estimate is correct",
+      "Because it replaces research with math"
+    ],
+    "answer": 0,
+    "explanation": "Confidence captures how trustworthy the evidence is. It prevents teams from treating thin evidence like validated demand."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: why vague problems attract oversized solutions",
+    "body": "Vague problems create room for imagination, status, and preference to fill the gaps.\n\nThat often leads to oversized solutions because nobody can say what would count as enough. Tight framing makes smaller, testable moves easier to justify."
+  },
+  {
+    "type": "quiz",
+    "question": "Your team sees a high-pain issue for a large customer, but the evidence suggests it affects only one unusual workflow. What is the strongest product-thinking move?",
+    "options": [
+      "Treat it as universally urgent and commit the full roadmap slot",
+      "Ignore it because only one customer mentioned it",
+      "Clarify the segment, confirm reach, and decide whether the right response is a targeted fix or broader discovery",
+      "Estimate engineering effort first and let that decide"
+    ],
+    "answer": 2,
+    "explanation": "Opportunity sizing depends on who is affected, how often, and how confident you are. Segment clarity is essential before committing broad scope."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can frame a problem clearly and size whether it is worth solving now"
+  }
+]

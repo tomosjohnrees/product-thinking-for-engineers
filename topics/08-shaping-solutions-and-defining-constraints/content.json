@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Write non-goals in plain language. If they sound hedged, they will not protect the scope when pressure arrives."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the main purpose of shaping a solution before implementation?",
+    "options": [
+      "To document every possible future feature in detail",
+      "To define a clear, constrained first bet that the team can evaluate and build",
+      "To remove the need for design review",
+      "To maximize scope so launch feels meaningful"
+    ],
+    "answer": 1,
+    "explanation": "Shaping clarifies what the first version is trying to prove, under which constraints, and what it intentionally excludes."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: What shaping does",
+    "body": "Shaping a solution is like packing for a short hike instead of an expedition.\n\nYou bring what is needed for this trip. You do not strap a tent, stove, and snow gear onto your back just because you might camp someday."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "solution-shape.ts",
+    "label": "solution-shape.ts"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "A smaller first version is not automatically timid. It is often the fastest route to useful evidence."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why are non-goals useful?",
+    "options": [
+      "They prevent the team from caring about the user problem",
+      "They reduce the need for prioritization later",
+      "They make explicit what the team is not solving yet, which protects focus and scope",
+      "They are only helpful for design teams"
+    ],
+    "answer": 2,
+    "explanation": "Non-goals stop accidental expansion and help everyone understand the intended shape of the bet."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: one-way doors versus easy edits",
+    "body": "Not every decision deserves the same ceremony.\n\nProduct-minded teams spend their debate time on choices that are expensive to reverse: data models, security boundaries, ownership splits, and architectural coupling. Fast edits can stay fast."
+  },
+  {
+    "type": "quiz",
+    "question": "Your team wants real-time cross-system sync in v1 because it sounds complete, but a batch update every 15 minutes would solve the user problem for now and cut months of complexity. What is the best product-thinking move?",
+    "options": [
+      "Insist on real-time because future scalability always comes first",
+      "Use the simpler constraint-aware option if it delivers the needed outcome and keeps the first bet learnable",
+      "Delay the project until real-time sync is affordable",
+      "Hide the tradeoff so stakeholders do not object"
+    ],
+    "answer": 1,
+    "explanation": "A shaped first bet should solve the problem slice with appropriate complexity. Do not pay irreversible cost early unless the user outcome truly requires it."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can shape a first-version solution with clear constraints and non-goals"
+  }
+]

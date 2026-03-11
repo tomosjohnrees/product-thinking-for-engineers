@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Pick one recurring moment in your current workflow, like planning or launch review, and add a single product-thinking question there this week."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the most sustainable way to build product-thinking skill as an engineer?",
+    "options": [
+      "Wait until you are formally promoted into product management",
+      "Build a small repeatable operating loop that connects evidence, framing, implementation, and learning",
+      "Attend every cross-functional meeting possible",
+      "Focus on architecture first and outcomes later"
+    ],
+    "answer": 1,
+    "explanation": "Durable habits beat occasional bursts of enthusiasm. A repeatable weekly loop makes the mindset practical."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Operating like a product engineer",
+    "body": "It is like cooking while also tasting the food as you go.\n\nYou are still cooking. You have not become the restaurant critic. You are just using feedback often enough to avoid serving the wrong meal."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "weekly-product-loop.ts",
+    "label": "weekly-product-loop.ts"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "You do not need PM authority to improve product judgment. You need disciplined habits and clear communication."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the main risk of turning product thinking into constant involvement everywhere?",
+    "options": [
+      "You will learn too much about users",
+      "You can become a bottleneck instead of a high-leverage collaborator",
+      "Engineering quality always drops when collaboration increases",
+      "It eliminates the need for PMs"
+    ],
+    "answer": 1,
+    "explanation": "Helpful influence is focused. If one engineer must touch every decision, the team slows and ownership becomes muddy."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: product thinking as career leverage",
+    "body": "Engineers who consistently connect implementation to outcomes become easier to trust with ambiguous work.\n\nThat matters at senior and staff levels because the hardest problems rarely arrive as clean technical tickets. They arrive as messy product situations with technical consequences."
+  },
+  {
+    "type": "quiz",
+    "question": "Your team is planning a feature and the ticket describes scope clearly, but nobody can say what user behavior should improve or how the team will learn after launch. What is the best product-engineer move?",
+    "options": [
+      "Proceed because the implementation is already well specified",
+      "Insert the missing product questions before delivery begins so the team is not shipping blind",
+      "Rewrite the whole roadmap yourself",
+      "Ignore it because metrics are a PM responsibility"
+    ],
+    "answer": 1,
+    "explanation": "This is exactly where product-minded engineering helps: making the outcome and learning loop explicit before work hardens around pure scope."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can describe a repeatable way to operate like a product-minded engineer on my team"
+  }
+]

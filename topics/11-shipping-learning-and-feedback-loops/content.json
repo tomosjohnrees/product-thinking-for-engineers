@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Write the first review date into the launch plan before release. If it is not scheduled, it often will not happen."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why should rollout planning be treated as part of product work rather than a release chore?",
+    "options": [
+      "Because staging and monitoring improve both risk management and the quality of post-launch learning",
+      "Because launch plans replace the need for metrics",
+      "Because support should own all feedback after shipping",
+      "Because rollout strategy only matters for enterprise products"
+    ],
+    "answer": 0,
+    "explanation": "A thoughtful rollout gives the team cleaner evidence and safer control over the launch, which directly affects product learning."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Feedback loops after launch",
+    "body": "Launching without follow-up is like planting seeds and never checking whether anything grew.\n\nYou did the planting. That does not tell you if the soil, water, and sunlight were actually right."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "release-loop.ts",
+    "label": "release-loop.ts"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "Do not let curiosity clicks or internal testing inflate your view of real adoption."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What usually causes post-launch learning to fail?",
+    "options": [
+      "Teams collect too many perfect metrics",
+      "The feature launches to a small segment first",
+      "There is no explicit follow-up cadence or decision point after the release",
+      "Support shares qualitative feedback"
+    ],
+    "answer": 2,
+    "explanation": "Without scheduled review and decision points, evidence gets ignored as the team shifts attention to new work."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: early signals can mislead",
+    "body": "The first 24 hours after launch often overrepresent curious users, internal champions, and the easiest paths through the feature.\n\nThat makes early data useful but dangerous. Treat it as directional until the fuller workflow and support reality show up."
+  },
+  {
+    "type": "quiz",
+    "question": "A rollout shows good adoption, but background processing delays double and internal ops teams start manual cleanup every morning. What should the team conclude?",
+    "options": [
+      "The launch is a success because adoption is high",
+      "The guardrails show the current implementation has hidden operational costs that may require iteration or rollback",
+      "Operational pain does not matter if customers are using the feature",
+      "The next step is to expand the rollout immediately"
+    ],
+    "answer": 1,
+    "explanation": "Adoption alone is not enough. Guardrail and operational signals may show that the release is not healthy yet."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can plan a launch so the team learns from it instead of just deploying it"
+  }
+]

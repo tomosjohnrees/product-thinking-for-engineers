@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "A prototype can answer the wrong question cleanly. Always ask what assumption the method actually tests."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the first step in choosing an experiment or prototype?",
+    "options": [
+      "Pick the method the team used last quarter",
+      "Identify what kind of risk is most important to reduce",
+      "Start building and measure later",
+      "Default to an A/B test because it feels rigorous"
+    ],
+    "answer": 1,
+    "explanation": "The method should match the risk. Value, usability, and feasibility uncertainty require different learning tools."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Risk reduction before building",
+    "body": "If you are crossing a river, you do not build a highway bridge just to learn whether people even need to cross there.\n\nFirst you might check the foot traffic, test the depth, and see where the current is strongest."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "experiment-plan.ts",
+    "label": "experiment-plan.ts"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "Write the stop condition as well as the success condition. Learning that a bet is not worth continuing is a win."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why should teams define success thresholds before running an experiment?",
+    "options": [
+      "Because thresholds eliminate all ambiguity in product decisions",
+      "Because it keeps the team from reinterpreting mixed evidence to fit a preferred narrative",
+      "Because it makes experiments faster to build",
+      "Because thresholds are only necessary for statistical testing"
+    ],
+    "answer": 1,
+    "explanation": "Predefined decision rules reduce hindsight bias and make the outcome of the experiment more actionable."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: not every uncertainty deserves an A/B test",
+    "body": "A/B tests are powerful when you can expose a real behavior change safely at scale.\n\nThey are weak when the question is comprehension in an early concept, operational feasibility, or whether users trust the thing enough to even try it."
+  },
+  {
+    "type": "quiz",
+    "question": "A team wants to know whether customers value scheduled exports at all. Which option is the strongest first step?",
+    "options": [
+      "Build the full scheduling backend and audit trail to be safe",
+      "Use a fake-door or lightweight demand test to check qualified interest before paying the full implementation cost",
+      "Run usability testing on a finished feature after launch",
+      "Skip testing because export requests already exist"
+    ],
+    "answer": 1,
+    "explanation": "If the main uncertainty is value, a lightweight demand test can answer the question more cheaply than full implementation."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can choose a lightweight way to reduce product risk before a full build"
+  }
+]

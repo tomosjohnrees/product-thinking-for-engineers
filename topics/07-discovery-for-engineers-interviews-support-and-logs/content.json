@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "If you join a customer call, write down the timeline of the workflow, not just the requested feature at the end."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why is it valuable to combine support, interview, analytics, and log data?",
+    "options": [
+      "Because each source is partial, and overlap increases confidence in the problem framing",
+      "Because system data should always override customer feedback",
+      "Because more data always guarantees a correct decision",
+      "Because it avoids the need for prioritization"
+    ],
+    "answer": 0,
+    "explanation": "Different evidence sources reveal different parts of reality. When multiple sources point at the same issue, confidence improves."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Why multiple evidence sources matter",
+    "body": "Imagine trying to understand a storm by looking through one small window.\n\nSupport shows the lightning. Logs show the wind. Analytics show where the roof leaks. You need more than one window to see the weather clearly."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "evidence-tracker.ts",
+    "label": "evidence-tracker.ts"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "Anecdotes are not useless. They are dangerous only when treated as universal without checking frequency or consequence."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is a good sign you are hearing the job behind a complaint during a call?",
+    "options": [
+      "The user lists five feature ideas quickly",
+      "You understand what they were trying to accomplish, what failed, and what workaround they used",
+      "The user compliments the design team",
+      "The user asks for a custom report"
+    ],
+    "answer": 1,
+    "explanation": "The strongest insight is the context around the pain: the goal, the breakdown, and the fallback behavior."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: beware feasibility bias",
+    "body": "Engineers often notice solutions they know how to build before they fully absorb the user problem.\n\nThat is normal. The discipline is catching yourself and asking whether the evidence also supports a different, simpler, or more strategic option."
+  },
+  {
+    "type": "quiz",
+    "question": "A high-profile customer demands a bulk delete tool. Support sees only two similar cases, but session replays show many users struggling with selecting records one by one. What is the best move?",
+    "options": [
+      "Ignore the customer because the sample size is small",
+      "Treat the exact request as validated and build bulk delete immediately",
+      "Investigate the broader selection workflow and compare whether the real pain is record management efficiency rather than delete specifically",
+      "Wait for the quarterly planning cycle and avoid looking deeper"
+    ],
+    "answer": 2,
+    "explanation": "The request may expose a wider workflow issue. Discovery should test the broader pattern before the team commits to the literal solution."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can gather and interpret lightweight discovery signals without overreacting to noise"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "If you only measure delivery volume, your team will eventually get good at finishing work that does not matter enough."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What best captures the difference between output and outcome?",
+    "options": [
+      "Output is design work, while outcome is engineering work",
+      "Output is what the team shipped, while outcome is the change created for users or the business",
+      "Output only matters before launch, while outcome only matters after launch",
+      "There is no practical difference if the ticket is complete"
+    ],
+    "answer": 1,
+    "explanation": "Output describes delivered work. Outcome describes whether that work changed behavior, solved pain, or improved a business signal."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Why this mindset matters",
+    "body": "Think of product thinking like building a bridge for commuters instead of winning an award for concrete.\n\nYou can pour perfect concrete and still leave the bridge pointed at the wrong river crossing.\nThe craftsmanship matters.\nThe destination matters more."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "delivery-review.ts",
+    "label": "delivery-review.ts"
+  },
+  {
+    "type": "callout",
+    "style": "tip",
+    "body": "A strong first question on any ticket is: **what becomes easier, faster, safer, or more confident for the user if this works?**"
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why does instrumenting a feature during implementation reflect product thinking?",
+    "options": [
+      "Because metrics replace the need to talk to users",
+      "Because it keeps the team focused on whether the feature helped, not only whether it shipped",
+      "Because it guarantees the feature will succeed",
+      "Because it lets engineers avoid discussing tradeoffs with PMs"
+    ],
+    "answer": 1,
+    "explanation": "Instrumentation makes learning possible. It turns launch into a measurable hypothesis instead of a one-way delivery event."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: where engineers create product risk",
+    "body": "Many product bets fail in the details no roadmap bullet ever mentions: a confusing empty state, a rollout with no guardrail, a slow query on the critical step, or a missing fallback when data is partial.\n\nThat is why product thinking belongs inside engineering work, not beside it. The implementation is often where the user's trust is either earned or quietly lost."
+  },
+  {
+    "type": "quiz",
+    "question": "Your team is asked to add another dashboard widget, but support data suggests users cannot find the right page in time. What is the strongest product-thinking response?",
+    "options": [
+      "Build the widget first because that is what the ticket says",
+      "Ask which user decision should improve and whether navigation or alerting is the real bottleneck",
+      "Delay the work until a formal strategy document exists",
+      "Treat support feedback as anecdotal and ignore it"
+    ],
+    "answer": 1,
+    "explanation": "The request may be a proxy for a deeper problem. Product thinking looks for the stuck moment and tests whether the proposed solution actually addresses it."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can explain why product thinking is part of engineering work, not separate from it"
+  }
+]

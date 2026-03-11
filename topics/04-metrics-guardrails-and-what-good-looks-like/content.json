@@ -1,0 +1,84 @@
+[
+  {
+    "type": "text",
+    "src": "overview.md"
+  },
+  {
+    "type": "callout",
+    "style": "info",
+    "body": "A metric with no decision attached is usually decoration."
+  },
+  {
+    "type": "text",
+    "src": "01-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "What is the best test for whether a metric is useful?",
+    "options": [
+      "It appears on the company dashboard",
+      "It looks impressive in a launch update",
+      "It would meaningfully change what the team does next",
+      "It is easy to collect with existing analytics"
+    ],
+    "answer": 2,
+    "explanation": "A useful metric supports a decision. If movement in the metric would not change behavior, it is probably not central enough."
+  },
+  {
+    "type": "reveal",
+    "label": "ELI5: Primary metric versus guardrail",
+    "body": "Think of driving to the airport.\n\nYour primary metric is arriving on time.\nYour guardrails are not crashing, not running out of fuel, and not getting a speeding ticket big enough to ruin the trip."
+  },
+  {
+    "type": "code",
+    "language": "ts",
+    "src": "metrics-plan.ts",
+    "label": "metrics-plan.ts"
+  },
+  {
+    "type": "callout",
+    "style": "warning",
+    "body": "Do not let an easy-to-log event stand in for the real behavior you care about if the two can drift apart."
+  },
+  {
+    "type": "text",
+    "src": "02-core.md"
+  },
+  {
+    "type": "quiz",
+    "question": "Why are guardrail metrics necessary?",
+    "options": [
+      "They make dashboards bigger and more persuasive",
+      "They reveal whether the team improved one outcome while damaging trust, quality, or another important area",
+      "They replace the need for a primary metric",
+      "They only matter for growth experiments"
+    ],
+    "answer": 1,
+    "explanation": "Guardrails protect against local optimization. They tell you whether an apparent win came with unacceptable side effects."
+  },
+  {
+    "type": "reveal",
+    "label": "Deep dive: leading indicators are not shortcuts to truth",
+    "body": "Leading indicators are useful because they move sooner than lagging business outcomes.\n\nBut they are still proxies. If the team stops checking whether the proxy still predicts the real outcome, the metric system drifts into ritual."
+  },
+  {
+    "type": "quiz",
+    "question": "A new onboarding shortcut raises completion rate, but support tickets from confused admins double because settings are skipped. What does this show?",
+    "options": [
+      "The primary metric should be ignored if it improves at all",
+      "The feature succeeded because adoption increased",
+      "The team needed a guardrail for downstream confusion or setup quality",
+      "Support volume is never relevant to product success"
+    ],
+    "answer": 2,
+    "explanation": "The change improved one surface metric but introduced new harm. A guardrail would have exposed that tradeoff explicitly."
+  },
+  {
+    "type": "text",
+    "src": "takeaways.md"
+  },
+  {
+    "type": "checkpoint",
+    "label": "I can define a primary metric and guardrails for a product change"
+  }
+]
